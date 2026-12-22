@@ -1,24 +1,24 @@
 # Marcos Maciel
 
-**Analista de Dados | Logística | Comércio Exterior — Jundiaí/SP**
+**Data Analyst | Logistics | Foreign Trade — Jundiaí/SP**
 
-## Sobre
+## About
 
-Analista de Dados com experiência em logística e comércio exterior. Trabalho com dashboards gerenciais em Power BI e Excel para apoiar a tomada de decisão, com foco em operação, custos, prazos e desempenho.
+Data Analyst with experience in logistics and foreign trade. I work with management dashboards in Power BI and Excel to support decision-making, focusing on operations, costs, deadlines and performance.
 
-- Power BI e Excel avançados
-- SQL e Python em evolução, aplicados em projetos
-- Interesse em dados, processos e melhoria contínua
+- Advanced Power BI and Excel
+- SQL and Python developing, applied in projects
+- Interest in data, processes and continuous improvement
 
-## Projetos em destaque
+## Featured projects
 
-- [dashboard-logistica-transportadora-modelo](https://github.com/marc0smaciel/dashboard-logistica-transportadora-modelo) — Dashboard de logística para transportadora (Power BI), com base Excel, SQL, Python e DAX.
-- [dashboard-liverpool-fc-desempenho-e-titulos](https://github.com/marc0smaciel/dashboard-liverpool-fc-desempenho-e-titulos) — Dashboard do Liverpool FC: títulos e campanhas, com base de dados, SQL e Python.
-- [dashboard-pcp-planejamento-e-controle-de-producao](https://github.com/marc0smaciel/dashboard-pcp-planejamento-e-controle-de-producao) — Dashboard de PCP industrial, com base Excel, SQL, Python e DAX.
-- [dashboard-agente-de-cargas-internacional](https://github.com/marc0smaciel/dashboard-agente-de-cargas-internacional) — Dashboard de agente de cargas internacional (exportação/importação, AWB, voos), com base, SQL e Python.
-- [dashboard-de-compras-estoque-e-reposicao](https://github.com/marc0smaciel/dashboard-de-compras-estoque-e-reposicao) — Dashboard de compras e reposição de estoque, com base Excel, SQL, Python e DAX.
+- [dashboard-logistica-transportadora-modelo](https://github.com/marc0smaciel/dashboard-logistica-transportadora-modelo) — Logistics dashboard for a carrier (Power BI), with an Excel database, SQL, Python and DAX.
+- [dashboard-liverpool-fc-desempenho-e-titulos](https://github.com/marc0smaciel/dashboard-liverpool-fc-desempenho-e-titulos) — Liverpool FC dashboard: titles and campaigns, with a database, SQL and Python.
+- [dashboard-pcp-planejamento-e-controle-de-producao](https://github.com/marc0smaciel/dashboard-pcp-planejamento-e-controle-de-producao) — Industrial PCP dashboard, with an Excel database, SQL, Python and DAX.
+- [dashboard-agente-de-cargas-internacional](https://github.com/marc0smaciel/dashboard-agente-de-cargas-internacional) — International freight forwarder dashboard (export/import, AWB, flights), with a database, SQL and Python.
+- [dashboard-de-compras-estoque-e-reposicao](https://github.com/marc0smaciel/dashboard-de-compras-estoque-e-reposicao) — Purchasing and inventory replenishment dashboard, with an Excel database, SQL, Python and DAX.
 
-## Ferramentas
+## Tools
 
 - Power BI
 - Excel
